@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix EUROLYA — Soins du visage minimalistes",
+  "description": "Boutique en ligne EUROLYA corrigée et repensée : catalogue de soins visage essentiels, fiches produits complètes, panier fonctionnel et rapport d\u0027audit détaillé de eurolya.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
